@@ -14,8 +14,8 @@ the fossil record.
   A missed night is caught up on the next run.
 - The simulation is deterministic and has no dependencies. The page imports the same code, so
   your browser can live tomorrow before it is written down.
-- The world was founded on 19 December 2026 with that date as its seed. Its future was not previewed
-  or rerolled.
+- The world was founded on 19 December 2026 with that date as its seed. Nobody looked at its future first,
+  and the seed was not shopped for.
 
 More in [docs/design.md](docs/design.md).
 

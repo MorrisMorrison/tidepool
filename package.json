@@ -1,0 +1,17 @@
+{
+  "name": "tidepool",
+  "version": "0.1.0",
+  "description": "A tiny world that keeps living when nobody is looking.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "advance": "node scripts/advance.js",
+    "soak": "node scripts/soak.js",
+    "build": "node scripts/build-site.js"
+  }
+}
