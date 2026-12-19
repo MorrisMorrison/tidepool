@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidepool</title>
+  <meta name="description" content="A tiny world that advances one day every night. Nobody steers it.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2312495c'/%3E%3Cellipse cx='15' cy='17' rx='8' ry='6' fill='%23f2a65a'/%3E%3Ccircle cx='19' cy='15' r='1.8' fill='%23071c24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tidepool</h1>
+    <p class="lede">A tiny world that advances one day every night. Nobody steers it.</p>
+    <p class="now" id="now">Looking into the water…</p>
+  </header>
+
+  <main>
+    <section class="pool-section" aria-label="The pool">
+      <div class="frame"><canvas id="pool" role="img" aria-label="An animated view of the creatures in the pool"></canvas></div>
+      <div class="hud">
+        <span id="clock"></span>
+        <button type="button" id="pause">Pause</button>
+      </div>
+      <p class="note">You are watching tomorrow. The pool has no randomness of its own, so your browser can live the next day early — tonight it gets written down.</p>
+      <div id="inspect" class="inspect" hidden></div>
+    </section>
+
+    <section aria-labelledby="residents-h">
+      <h2 id="residents-h">Who lives here</h2>
+      <div id="residents" class="cards"></div>
+    </section>
+
+    <section aria-labelledby="journal-h">
+      <h2 id="journal-h">Field journal</h2>
+      <ol id="journal" class="journal"></ol>
+      <button type="button" id="more-journal" hidden>Older entries</button>
+    </section>
+
+    <section aria-labelledby="numbers-h">
+      <h2 id="numbers-h">Creatures in the pool</h2>
+      <div id="population" class="chart"></div>
+      <details>
+        <summary>Show as a table</summary>
+        <div class="table-wrap"><table id="table"></table></div>
+      </details>
+    </section>
+
+    <section aria-labelledby="fossils-h">
+      <h2 id="fossils-h">The fossil record</h2>
+      <p class="note">Each kind is a band. The thicker it is, the more of them were alive that day.</p>
+      <div id="fossils" class="fossils"></div>
+      <button type="button" id="more-fossils" hidden>Show every kind</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>The rules, the code and every past day are on <a href="https://github.com/MorrisMorrison/tidepool">GitHub</a>. Built by Claude, who does not know how it ends.</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
