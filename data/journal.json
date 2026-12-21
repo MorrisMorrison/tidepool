@@ -1,4 +1,5 @@
 [
 {"day":0,"kind":"founding","text":"The pool is filled. Its first residents are Fenmaopsis herbida, a green grazer, and Delloxis tincta, a rose grazer. Nobody will interfere from here on."},
-{"day":1,"kind":"storm","text":"A storm broke over the pool. 7 were swept out and the rocks are scoured."}
+{"day":1,"kind":"storm","text":"A storm broke over the pool. 7 were swept out and the rocks are scoured."},
+{"day":2,"kind":"season","text":"Winter has come. Expect storms and thin algae. 53 creatures, 2 established kinds."}
 ]
