@@ -4,5 +4,6 @@
 {"day":2,"total":97,"algae":0.369,"born":44,"eaten":0,"starved":0,"aged":0,"swept":0,"counts":{"1":63,"2":34}},
 {"day":3,"total":124,"algae":0.19,"born":27,"eaten":0,"starved":0,"aged":0,"swept":0,"counts":{"1":83,"2":41}},
 {"day":4,"total":138,"algae":0.042,"born":14,"eaten":0,"starved":0,"aged":0,"swept":0,"counts":{"1":93,"2":45}},
-{"day":5,"total":146,"algae":0.013,"born":8,"eaten":0,"starved":0,"aged":0,"swept":0,"counts":{"1":99,"2":46,"3":1}}
+{"day":5,"total":146,"algae":0.013,"born":8,"eaten":0,"starved":0,"aged":0,"swept":0,"counts":{"1":99,"2":46,"3":1}},
+{"day":6,"total":145,"algae":0.008,"born":1,"eaten":0,"starved":2,"aged":0,"swept":0,"counts":{"1":97,"2":47,"3":1}}
 ]
