@@ -3,5 +3,7 @@
 {"day":1,"kind":"storm","text":"A storm broke over the pool. 7 were swept out and the rocks are scoured."},
 {"day":2,"kind":"season","text":"Winter has come. Expect storms and thin algae. 53 creatures, 2 established kinds."},
 {"day":3,"kind":"thriving","text":"Fenmaopsis herbida is thriving: 83 of them, a green grazer.","species":1},
-{"day":11,"kind":"ascendant","text":"The pool belongs to Delloxis tincta for now: 33 of them.","species":2}
+{"day":11,"kind":"ascendant","text":"The pool belongs to Delloxis tincta for now: 33 of them.","species":2},
+{"day":14,"kind":"storm","text":"Rough seas in the night. I count 13 fewer this morning."},
+{"day":14,"kind":"thin","text":"Thin times. Only 32 creatures left in the pool."}
 ]
